@@ -1,0 +1,127 @@
+{
+  "train_samples": 100,
+  "eval_samples": 35,
+  "classification": {
+    "accuracy": 0.9429,
+    "macro_f1": 0.9491,
+    "weighted_f1": 0.944,
+    "labels": [
+      "AI & Autonomous Agents",
+      "Full-Stack Software",
+      "Cloud & DevOps",
+      "Growth & Technical SEO",
+      "General / Out-of-Scope"
+    ],
+    "confusion_matrix": [
+      [
+        9,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "per_class": {
+      "AI & Autonomous Agents": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "support": 10
+      },
+      "Full-Stack Software": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 8
+      },
+      "Cloud & DevOps": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      },
+      "Growth & Technical SEO": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "General / Out-of-Scope": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      }
+    },
+    "misclassified_examples": [
+      {
+        "lead_id": "EVL-031",
+        "company_name": "MediCloud Connect",
+        "true_category": "AI & Autonomous Agents",
+        "predicted_category": "Full-Stack Software",
+        "confidence": 0.3199,
+        "inquiry": "We are launching a digital clinic platform that needs patient booking web pages, automated WhatsApp reminders, and scalable cloud hosting. Budget $25,000, launch in 45 days."
+      },
+      {
+        "lead_id": "EVL-035",
+        "company_name": "LawPortal",
+        "true_category": "Growth & Technical SEO",
+        "predicted_category": "Full-Stack Software",
+        "confidence": 0.2955,
+        "inquiry": "Our legal marketplace web app is built in Next.js, and we need better Google indexing plus structured schema markup to drive client inquiries. Budget $8,000, 4 weeks."
+      }
+    ]
+  },
+  "extraction": {
+    "industry_accuracy": 0.8857,
+    "budget_detection": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support_positive": 28
+    },
+    "timeline_detection": {
+      "precision": 0.9655,
+      "recall": 1.0,
+      "f1": 0.9825,
+      "support_positive": 28
+    }
+  },
+  "scoring": {
+    "priority_agreement_accuracy": 0.6857,
+    "priority_macro_f1": 0.6222
+  },
+  "latency_ms": {
+    "mean": 6.8,
+    "p95": 7.21,
+    "max": 29.18
+  }
+}
